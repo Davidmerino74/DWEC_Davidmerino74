@@ -171,12 +171,13 @@ console.log("la suma de mi lista es :"+resultado);
 //ejercicio10()
 
 
-//  11● En este ejempo debes crear una función que reciba como argumento una PALABRA y 
-// devuelva verdadero o falso (tru o false) dependiendo de si (es una vocal)CONTIENE VOCAL o no. Debe 
+//  11● En este ejempo debes crear una función que reciba como argumento una letra y 
+// devuelva verdadero o falso (tru o false) dependiendo de si es una vocal o no. Debe 
 // funcionar igual con mayúsculas y con minúsculas y por supuesto usando arrays.
 function ejercicio11(){
-    function es_palabra(palabra){
-        let minuscula=palabra.toLowerCase();//pasandolo a minusculas evitamos comprobar AEIOU en mayusculas
+    function es_palabra(letra){
+        let minuscula=letra.toLowerCase();//pasandolo a minusculas evitamos comprobar AEIOU en mayusculas
+        const vocales=["a","e","i","o","u"];
         let arrayPalabra=minuscula.split("");
         for(let i=0;i<arrayPalabra.length;i++){
             if(
