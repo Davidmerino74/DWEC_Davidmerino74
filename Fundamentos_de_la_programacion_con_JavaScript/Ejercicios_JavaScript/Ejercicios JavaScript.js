@@ -175,25 +175,12 @@ console.log("la suma de mi lista es :"+resultado);
 // devuelva verdadero o falso (tru o false) dependiendo de si es una vocal o no. Debe 
 // funcionar igual con mayúsculas y con minúsculas y por supuesto usando arrays.
 function ejercicio11(){
-    function es_palabra(letra){
+    function es_letra(letra){
         let minuscula=letra.toLowerCase();//pasandolo a minusculas evitamos comprobar AEIOU en mayusculas
         const vocales=["a","e","i","o","u"];
-        let arrayPalabra=minuscula.split("");
-        for(let i=0;i<arrayPalabra.length;i++){
-            if(
-                arrayPalabra[i]=="a"||
-                arrayPalabra[i]=="e"||
-                arrayPalabra[i]=="i"||
-                arrayPalabra[i]=="o"||
-                arrayPalabra[i]=="u"
-            ){
-                console.log(true);
-                return;//si devuelve true termina con el return y si no encuentra nada sale del for y devuelve false
-            }
-        }
-        console.log(false);
+        return vocales.includes(minuscula)
     }
-    es_palabra("CASA");
+    es_letra("A");
 }
 //ejercicio11();
 
